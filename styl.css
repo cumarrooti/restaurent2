@@ -58,7 +58,7 @@
     height: 500px;
     background-position: center;
     background-size: cover;
-    background-image: url(./heroimage.jpg);
+    background-image: url(./images/heroimage.jpg);
     padding: 6rem 50px;
 
 }
@@ -358,7 +358,7 @@ html{
     .bg-image{
     width: 100%;
     height: 500px;
-    background-image: url(./heroimage.jpg);
+    background-image: url(./images/heroimage.jpg);
     background-size: cover;
     background-position: center;
     padding: 3rem 30px;
